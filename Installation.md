@@ -34,5 +34,11 @@ time make -j
 ## user    0m51.687s
 ## sys     0m7.801s
 ```
-
-After that, you can re-make at any time. The latest build will be in your `$PATH`, installed in `${FALCON_PERFIX}`.
+After that, you can re-make at any time. Incremental builds should be fine:
+```sh
+time make -j
+## real    0m1.389s
+## user    0m0.566s
+## sys     0m0.832s
+```
+The latest build will be in your `$PATH`, installed in `${FALCON_PERFIX}`.
