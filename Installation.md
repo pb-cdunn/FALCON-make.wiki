@@ -24,8 +24,15 @@ git clone git://github.com/pb-cdunn/FALCON-make.git
 We need to install the dependencies into the virtual environment:
 ```sh
 cd FALCON-make
-make -j
+make
 ```
-Parallel builds should work fine.
+Parallel builds should work fine. On a 48-core machine:
+```sh
+make clean
+time make -j
+## real    0m4.163s
+## user    0m51.687s
+## sys     0m7.801s
+```
 
 After that, you can re-make at any time. The latest build will be in your `$PATH`, installed in `${FALCON_PERFIX}`.
