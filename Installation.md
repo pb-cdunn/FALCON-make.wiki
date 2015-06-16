@@ -14,11 +14,8 @@ virtualenv -p $(shell which python2.7) --no-site-packages  --always-copy ${FALCO
 You will need two python packges, `pypeFLOW` and `FALCON`, and two C packages,
 `DALINGER` and `DAZZ_DB`.
 ```sh
-git clone git://github.com/pb-cdunn/FALCON-modules.git
-cd FALCON-modules
-git submodule update --init
 cd ..
-git clone git://github.com/pb-cdunn/FALCON-make.git
+git submodule update --init
 ```
 ## Build and install
 We need to install the dependencies into the virtual environment:
