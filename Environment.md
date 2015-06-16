@@ -3,14 +3,16 @@
 * `FALCON_PREFIX` should point to the virtualenv.
   * default is `../fc_env` (wrt to FALCON-make)
 * `FALCON_WORKSPACE` is the directory of your submodules.
-  * default is `../FALCON-modules` (wrt FALCON-make)
+  * default is `..` (wrt FALCON-make)
 
 If you use the standard directory structure, then you will not need to set those.
 ```
 integration-dir/
-    FALCON-modules/
     FALCON-make/
     fc_env/
+    FALCON/
+    DALIGNER/
+    ...
 ```
 
 ## Basic dependencies
