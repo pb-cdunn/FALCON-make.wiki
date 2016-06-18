@@ -1,18 +1,16 @@
 ## Set-up
 
-You will need an active **virtualenv**.
+We have dropped **virtualenv**. But you may need to update your `PATH`
 
 ```sh
-export FALCON_PREFIX=fc_env
-mkdir -p ${FALCON_PREFIX}
-virtualenv -p $(shell which python2.7) --no-site-packages  --always-copy ${FALCON_PREFIX}
-. ${FALCON_PREFIX}/bin/activate
+export PYTHONUSERBASE=$(pwd)/fc_env
+export PATH=${PYTHONUSERBASE}/bin:${PATH}
 ```
 * [[Environment]]
 
 ## Fetch repositories
-You will need two python packges, `pypeFLOW` and `FALCON`, and two C packages,
-`DALINGER` and `DAZZ_DB`.
+You will need two python packges, `pypeFLOW` and `FALCON`, and some C packages,
+e.g. `DALINGER` and `DAZZ_DB`.
 ```sh
 cd ..
 git submodule update --init
@@ -38,4 +36,4 @@ time make -j
 ## user    0m0.566s
 ## sys     0m0.832s
 ```
-The latest build will be in your `$PATH`, installed in `${FALCON_PERFIX}`.
+The latest build will be in your `$PATH`, installed in `${PYTHONUSERBASE}` (or `fc_env` if you failed to set it).
